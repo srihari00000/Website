@@ -1,0 +1,31 @@
+﻿
+> website@1.0.0 lint
+> next lint
+
+node.exe : Invalid 
+project directory 
+provided, no such 
+directory: C:\Users\s
+riha\OneDrive\Desktop
+\Website\lint
+At line:1 char:1
++ & "C:\Program Files
+\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (Invalid   
+  project...op\We    
+bsite\lint:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 

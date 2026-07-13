@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-surface: #111415;
+    --color-on-surface: #e1e3e4;
+    --color-secondary: #ffb77c;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+@layer utilities {
+  .hover-fine {
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        color: var(--color-secondary);
+      }
+    }
+  }
+
+  .hover-underline {
+    position: relative;
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--color-secondary);
+      transition: width 200ms ease-out;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      &:hover::after {
+        width: 100%;
+      }
+    }
+  }
+
+  .view-transition-fast {
+    view-transition-name: main-content;
+  }
+}
